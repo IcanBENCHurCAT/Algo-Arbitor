@@ -35,8 +35,8 @@ importers:
         specifier: ^1.5.1
         version: 1.5.1(openai@7.53.0(zod@4.6.7))
       '@langchain/openai':
-        specifier: ^1.8.4
-        version: 1.8.4(@langchain/core@1.5.1(openai@7.53.0(zod@4.6.7)))
+        specifier: ^1.8.6
+        version: 1.8.6(@langchain/core@1.5.1(openai@7.53.0(zod@4.6.7)))
       algosdk:
         specifier: ^3.9.0
         version: 3.9.0
@@ -456,11 +456,11 @@ packages:
     resolution: {integrity: sha512-vPtTZGYxzpJBDJ4BHkPJZpC4+ceAFl+Fs1YCXy2VQiUsPRvNEJmXIE/sJLza5MroKRltPLMfJ/qIsSPHqUBr1w==}
     engines: {node: '>=20'}
 
-  '@langchain/openai@1.8.4':
-    resolution: {integrity: sha512-SMbIgGuZrjntuzOr1K6SR+6www3niEGvQ2mLDWHuEHNjYqxGBwelmfb/Mqd9GeFhb5BXFhnpbvHDpy6O2jtQKg==}
+  '@langchain/openai@1.8.6':
+    resolution: {integrity: sha512-Z1/UuKzrTF4F2gSDSjembR0+LT+UtRF1wnaEf6w0cGyfNwhpcZs59lN8txHf76UcsVnvm7FAf0ym0KltmPy8mg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@langchain/core': ^1.4.0
+      '@langchain/core': ^1.5.1
 
   '@parcel/watcher-android-arm64@2.6.0':
     resolution: {integrity: sha512-trgpLSCKRC/huFjXX/Smh+0sWe4+YtKfktIToiMl59ghz7z+qkH6kMvNnUbLyRs9N11t8l4svSCs1+5B3rOAhA==}
@@ -2502,7 +2502,7 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/openai@1.8.4(@langchain/core@1.5.1(openai@7.53.0(zod@4.6.7)))':
+  '@langchain/openai@1.8.6(@langchain/core@1.5.1(openai@7.53.0(zod@4.6.7)))':
     dependencies:
       '@langchain/core': 1.5.1(openai@7.53.0(zod@4.6.7))
       js-tiktoken: 1.0.21
